@@ -1,0 +1,6 @@
+*.nds
+*.srl
+*.sav
+*.dsv
+*.xdelta
+release/
